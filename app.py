@@ -35,4 +35,11 @@ if __name__ == "__main__":
     print("Đăng ký lớp kỹ năng")
     print(dang_ky("L01", "SV01"))  # True
     print(dang_ky("L01", "SV01"))  # False (trung)
-    print(dang_ky("L99", "SV02"))  # False (lop khong ton tai)
+    print(dang_ky("L99", "SV02"))  # False (lop khong ton tai)    if __name__ == "__main__":
+if __name__ == "__main__":
+    print("Đăng ký lớp kỹ năng")
+    print(dang_ky("L01", "SV01"))  # True
+    print(dang_ky("L01", "SV01"))  # False
+    print(dang_ky("L99", "SV02"))  # False
+    tong_hoc_phi = xem_lop()
+    print("Tổng học phí:", tong_hoc_phi)
